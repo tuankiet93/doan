@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <title>X Phone</title>
+    <link rel="icon" type="image/png" href="Picture/Icon.png"/>
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký & Đăng nhập</title>
+    <script src="js/jQuery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/DangKyChinh.js"></script>
+    
+    <link rel="stylesheet" type="text/css" href="css/dwtCSS.css">
+    <link rel="stylesheet" type="text/css" href="css/Menu.css">
+    <link rel="stylesheet" type="text/css" href="css/Header.css">
+    <link rel="stylesheet" type="text/css" href="css/Body.css">
+    <link rel="stylesheet" type="text/css" href="css/DangKyChinh.css">
+</head>
+<body>
+
+
+<div class="content-wrapper">
+
+
+	<header class="Header">
+
+    <div class="Logo">
+        <img src="Logo.png"/>
+    </div>
+
+
+    <div class="search">
+        <input id="searchInput" type="text" placeholder="Tìm sản phẩm bạn cần..." />
+    </div>
+
+	</header>
+
+
+  <nav class="Menu">
+        <div class="nav-container">
+            <ul class="menu">
+
+                <li class="active"><a href="index.html">Trang chủ</a></li>
+                <li><a href="Sanpham.html">Thông tin sản phẩm</a></li>
+                <li><a href="Lienhe.html">Liên hệ</a></li>
+            </ul>
+            <div class="user-actions">
+                <a href="DangNhap.html"><i class="fas fa-user"></i> Đăng nhập</a>
+                <a href="DangKyChinh.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Đăng ký</a>
+            </div>
+        </div>
+  </nav>
+
+
+    <!-- #BeginEditable "Edit1" --> 
+    <div class="container" id="form-container">
+    <h2 id="form-title">Đăng Ký</h2>
+    <input type="text" id="username" placeholder="Tên đăng nhập">
+    <input type="email" id="email" placeholder="Email (chỉ dành cho đăng ký)">
+    <input type="password" id="password" placeholder="Mật khẩu">
+    <button onclick="handleAction()" id="main-btn">Đăng Ký</button>
+    <!-- <p class="toggle-link" onclick="toggleForm()" id="toggle-text">Đã có tài khoản? Đăng nhập</p> -->
+</div>
+<!-- #EndEditable -->
+</div>
+
+    <div class="footer_1">
+    <footer>
+        <div class="footer-content">
+            <p>&#169; Online Store Copyright</p>
+            <div class="newsletter">
+                <label>Get deals:</label>
+                <input type="email"  id="newsletter-email" placeholder="Email Address">
+                <button class="signup-btn"  onclick="subscribe()" >GET</button>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+<script>
+    // let isLogin = false;
+
+    // function toggleForm() {
+    //     isLogin = !isLogin;
+    //     document.getElementById('form-title').innerText = isLogin ? "Đăng Nhập" : "Đăng Ký";
+    //     document.getElementById('main-btn').innerText = isLogin ? "Đăng Nhập" : "Đăng Ký";
+    //     document.getElementById('email').style.display = isLogin ? "none" : "block";
+    //     document.getElementById('toggle-text').innerText = isLogin ? "Chưa có tài khoản? Đăng ký" : "Đã có tài khoản? Đăng nhập";
+    // }
+
+    // async function handleAction() {
+    //     const username = document.getElementById('username').value;
+    //     const password = document.getElementById('password').value;
+    //     const email = document.getElementById('email').value;
+        
+    //     const endpoint = isLogin ? '/login' : '/register';
+    //     const payload = isLogin ? { username, password } : { username, password, email };
+
+    //     try {
+    //         const response = await fetch(`http://localhost:3000${endpoint}`, {
+    //             method: 'POST',
+    //             headers: { 'Content-Type': 'application/json' },
+    //             body: JSON.stringify(payload)
+    //         });
+    //         const data = await response.json();
+    //         alert(data.message);
+    //     } catch (error) {
+    //         alert("Không thể kết nối đến Server!");
+    //     }
+    // }
+</script>
+
+</body>
+</html>

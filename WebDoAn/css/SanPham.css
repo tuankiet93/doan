@@ -1,0 +1,631 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Be+Vietnam+Pro:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.body_body {
+    background-color: #f4f4f4;
+    display: flex;
+    
+}
+   
+
+
+.Box_add {
+    
+    border-radius: 10px 10px 10px 10px;
+    border-top: none;
+    border: 2px solid black;
+    width: 299px;
+    height: auto;
+    margin-left: 700px;
+    margin-top: -2500px;
+    margin-bottom: 2500px;  
+    }
+
+/*code banner*/
+
+
+.Logo_Box_header{
+        font-size: 25px;
+        width: 60px;
+        margin-left: 10px;
+        padding-top: 7px;
+    }
+
+.Text_Box_Header {
+    margin-left: 50px;
+    margin-top: -25px;
+
+}
+
+.Box_header {
+    border-radius: 10px 10px 0px 0px;
+    border: 2px dashed black;
+
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    margin-left: 20px;
+    width: 260px;
+    height: 50px;
+    
+}
+
+.ImgHeader1 {
+        padding: 30px 40px 10px 10px;
+        width: 205px ;
+    }
+
+.ImgHeader2 {
+        padding: 30px 40px 10px 10px;
+        width: 179px ;
+    }
+
+footer{
+    
+  margin-top: 100px;  
+}
+
+.card-footer {
+    
+    button {
+      width: 160px; 
+      height: 35px;
+      color: blue;
+      
+      margin-left: px;
+    }
+    
+    .p_2 {
+        margin-top: 4px;
+        color: black;
+        font-size: 13px;
+    }
+}
+
+.grid_sanpham{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 600px;
+    height: 1000px;
+}
+
+
+.text_body_1 {
+    
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+    padding: 5px;
+}
+
+
+/*animation anh trong khung*/
+.transition {
+    border-radius: 20px;
+    padding: 5px;
+    width: 200px;
+    height: 300px;
+    background-color: #ffffff;
+    transition: width 2s ;
+    position: relative; /* z-index chỉ hoạt động khi có position */
+    z-index: 2;/* Số âm để đảm bảo nó nằm dưới mọi thứ khác */
+    margin-bottom: 10px;
+    transition-delay: 0,5s ; /* Đợi 0.5s trước khi bắt đầu mở rộng */
+    box-shadow: 0 4px 8px rgba(0, 0, 0.2, 0.6);
+}
+
+
+.transition:hover {
+width: 1060px;
+}
+
+
+
+
+.nen_transition {
+    width: 860px;
+    height: 300px;
+    background-color: #ffffff;
+    transition: width 2s;
+    float: right;
+    margin-top: -310px;
+    margin-bottom: 10px;
+    
+    
+    position: relative; /* z-index chỉ hoạt động khi có position */
+    z-index: 0;/* Số âm để đảm bảo nó nằm dưới mọi thứ khác */
+}
+.img_1 {
+    width: 230px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+.img_2 {
+    width: 230px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+.img_3 {
+    width: 240px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+.img_4 {
+    width: 240px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+.img_5 {
+    width: 240px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+.img_6 {
+    width: 240px;
+    height: 280px;
+    margin-left: -26px;
+    margin-top: -230px;
+}
+/*thiết kế chu thong tin san pham*/
+
+
+
+
+
+
+/*chữ hover trong thẻ mở ra*/
+
+/* Khu vực chứa chữ - Mặc định ẩn */
+.content-box {
+    padding: 0 20px;
+    white-space: nowrap; /* Giữ chữ trên 1 dòng để không bị nhảy khi mở */
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.5s ease;
+    transition-delay: 0.2s; /* Chờ thẻ mở ra một chút rồi mới hiện chữ */
+    
+}
+
+/* Hiện chữ khi hover */
+.transition:hover .content-box {
+    opacity: 1;
+    transform: translateX(0);
+    
+}
+
+
+/* Style cho chữ */
+.promo-text {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: #050505;
+    text-transform: uppercase;
+    text-align: center;
+    margin-left: 50px;
+    
+}
+/**/
+
+
+
+
+
+
+
+
+
+/*thiet kế chữ ưu đãi tốt */
+
+.dark-aurora {
+    /* Font chữ hiện đại, không chân để dễ nhìn */
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    padding: 30px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+    /* Màu chữ Gradient xanh tím cực quang */
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #a8edea 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+
+    /* Đổ bóng đa tầng tạo hiệu ứng nổi khối (Glow Effect) */
+    filter: drop-shadow(0 0 8px rgba(79, 172, 254, 0.6));
+    
+    position: relative;
+}
+
+/* Hiệu ứng khi di chuột vào (Hover) */
+.dark-aurora:hover {
+    letter-spacing: 5px; /* Giãn chữ nhẹ khi hover */
+    filter: drop-shadow(0 0 15px rgba(0, 242, 254, 0.9));
+    transform: scale(1.05);
+}
+
+/* Đường trang trí mờ phía dưới */
+.dark-aurora::after {
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: #4facfe;
+    border-radius: 2px;
+    opacity: 0.5;
+    transition: width 0.3s ease;
+}
+
+.dark-aurora:hover::after {
+    width: 150px; /* Thanh ngang dài ra khi hover */
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Khung nhìn của Banner */
+.banner-container {
+    width: 1300px; /* Tùy chỉnh chiều rộng */
+    height: 400px; /* Tùy chỉnh chiều cao */
+    margin: 20px auto;
+    overflow: hidden; /* Ẩn các ảnh nằm ngoài khung */
+    border: 2px solid #333;
+    margin-top: -40px;
+    margin-left: -110px;
+}
+
+/* Dải chứa toàn bộ ảnh */
+
+.banner-wrapper {
+    display: flex;
+    width: 400%;
+    /* 15s cho thoải mái thời gian dừng, chuyển động sẽ mượt hơn */
+    animation: slide 15s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+
+
+
+/* Định dạng từng tấm ảnh */
+.banner-wrapper img {
+    width: 1350px; /* Khớp với banner-container */
+    height: 400px;
+    object-fit: fill; /* Giúp ảnh không bị méo */
+}
+
+/* Hiệu ứng chuyển động */
+/* @keyframes slide { */
+    /* 0% { transform: translateX(0); }             Ảnh 1 */
+    /* 25% { transform: translateX(-1300px); }      Chuyển sang Ảnh 2 */
+    /* 50% { transform: translateX(-2595px); }     Chuyển sang Ảnh 3 */
+    /* 75% { 75% transform: translateX(-3900px); }     Chuyển sang Ảnh 4 (là ảnh 1 lặp lại) */
+    /* 100% { transform: translateX(0); }          Reset về vị trí đầu */
+/* } */
+
+@keyframes slide {
+    /* Ảnh 1 đứng yên từ 0% đến 20% */
+    0% { transform: translateX(0); }
+    20% { transform: translateX(0); }
+
+    /* Chuyển động từ 20% đến 25% - trượt sang ảnh 2 */
+    25% { transform: translateX(-1298px); }
+    /* Ảnh 2 đứng yên từ 25% đến 45% */
+    45% { transform: translateX(-1298px); }
+
+    /* Chuyển động từ 45% đến 50% - trượt sang ảnh 3 */
+    50% { transform: translateX(-2595px); }
+    /* Ảnh 3 đứng yên từ 50% đến 70% */
+    70% { transform: translateX(-2595px); }
+
+    /* Chuyển động từ 70% đến 75% - trượt sang ảnh cuối (về lại ảnh 1) */
+    75% { transform: translateX(-3890px); }
+    /* Giữ ảnh cuối một chút rồi reset */
+    95% { transform: translateX(-3890px); }
+    100% { transform: translateX(0); }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.body_1 {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            
+        }
+
+        .product-card {
+            width: 1100px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+            
+        }
+
+        /* Thay thế toàn bộ phần .content-wrapper trong SanPham.css bằng: */
+.box_anh {
+    max-height: 930px;
+    overflow: hidden;
+    transition: max-height 0.6s ease-in-out;
+    position: relative;
+}
+
+.box_anh::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(transparent, white);
+    transition: opacity 0.4s;
+}
+
+.box_anh.is-expanded {
+    max-height: 2600px;
+}
+
+.box_anh.is-expanded::after {
+    opacity: 0;
+    pointer-events: none;
+}
+
+        
+
+        /* --- CSS Nút bấm --- */
+        .btn-toggle {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-toggle:hover {
+            background-color: #0056b3;
+        }
+
+
+
+        /* Mobile Styles */
+@media screen and (max-width: 600px) {
+    .product-card {
+        width: 90%; /* Trên điện thoại card sẽ chiếm 90% chiều rộng */
+    }
+    
+    .btn-toggle {
+        padding: 15px; /* Làm nút to hơn cho dễ chạm bằng ngón tay */
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+    --primary-blue: #00BFFF; /* Màu xanh từ image_6562f4.png */
+    --accent-red: #ff4757;
+}
+
+/* Nhãn giảm giá 50% */
+.badge {
+    position: absolute;
+    height: 100px;
+    width: 200px;
+    left: 15px;
+    background: var(--accent-red);
+    color: white;
+    padding: 40px 0px 5px 50px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    z-index: 2;
+    animation: pulse 2s infinite;
+    margin-top: 40px;
+    margin-left: 600px;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 71, 87, 0.7); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255, 71, 87, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 71, 87, 0); }
+}
+
+
+
+
+
+
+
+/*hieu ung chu thong tin san pham*/
+/* .text_body_1 h1 {
+  font-family: 'Arial', sans-serif;
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.text_body_1 h1:hover {
+  transform: scale(1.05);
+} */
+
+
+
+
+
+/*1*/
+/*Hiệu ứng Gạch Chân "Neon" Dưới Chữ*/
+/* .text_body_1 h1 {
+  position: relative;
+  font-size: 2.5rem;
+  color: #333;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.text_body_1 h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  height: 4px;
+  background-color: #00d2ff;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.text_body_1 h1:hover::after {
+  width: 100%;
+} */
+
+
+/*Hiệu ứng "Glassmorphism" & Viền Chữ (Lạ mắt)*/
+
+/* .text_body_1 h1 {
+  font-size: 3.5rem;
+  color: white;
+  -webkit-text-stroke: 1px #444; 
+  letter-spacing: 5px;
+  text-shadow: 
+    3px 3px 0px #eee, 
+    5px 5px 0px rgba(0,0,0,0.1);
+  opacity: 0.9;
+} */
+/*1*/
+
+
+
+
+/* Thêm font Google để chữ không bị lỗi chân phương và hiển thị tiếng Việt tốt nhất */
+
+
+.text_body_1 h1 {
+  font-family: 'Montserrat', sans-serif; /* Sử dụng font Montserrat cực dày cho thiết kế hiện đại */
+  font-size: 4.2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  position: relative;
+  margin: 0;
+  text-align: center;
+
+  /* 1. Hiệu ứng Text Gradient & Shine */
+  background: linear-gradient(to right, #2c3e50 20%, #fff 40%, #fff 60%, #2c3e50 80%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* 2. Hiệu ứng viền (stroke) và bóng đổ 3D */
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.5);
+  filter: drop-shadow(2px 2px 0px #333) 
+          drop-shadow(4px 4px 10px rgba(0,0,0,0.5));
+
+  /* 3. Kết hợp 2 animation: Chạy sáng và Bay nhẹ */
+  animation: 
+    shine-border 4s linear infinite, 
+    float-auto 3s ease-in-out infinite;
+}
+
+/* Lớp giả tạo hiệu ứng phát sáng mờ phía sau */
+.text_body_1 h1::before {
+  content: attr(data-text); /* Sử dụng attr để đồng bộ nội dung tự động */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-text-stroke: 2px #444;
+  filter: blur(4px);
+  z-index: -1;
+  opacity: 0.5;
+  animation: pulse-border 5s infinite;
+}
+
+/* --- Các hiệu ứng Animation --- */
+
+@keyframes shine-border {
+  to { background-position: 200% center; }
+}
+
+@keyframes float-auto {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.01); }
+}
+
+@keyframes pulse-border {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); filter: blur(8px); }
+}
+
+
+

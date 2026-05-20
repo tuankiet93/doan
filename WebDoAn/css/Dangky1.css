@@ -1,0 +1,74 @@
+/* Reset cơ bản để giao diện đồng nhất */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Căn giữa toàn bộ form trên màn hình */
+
+
+/* Hộp chứa cả hai form */
+#auth-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; /* Giới hạn chiều rộng để form không bị bẹt */
+    margin: 100px auto;
+}
+
+/* Bố cục dọc cho các phần tử trong form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Style cho các ô nhập liệu */
+input {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+/* Hiệu ứng khi nhấp vào ô nhập liệu */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Style cho nút bấm */
+button {
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hiệu ứng khi hover chuột qua nút bấm */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Đường kẻ phân cách giữa 2 form */
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #e0e0e0;
+}

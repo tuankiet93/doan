@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../js/jQuery.js"></script>
+    <script src="../js/bootstrap.js"></script>
+    <link rel="stylesheet" type="text/css" href="../css/dwtCSS.css">
+	<title>Online Store</title>
+</head>
+
+<body>
+
+<div class="content-wrapper">
+	<header>
+        <p>LOGO pic</p>
+        <div class="search">
+            <input id="searchInput" type="text" placeholder="Tìm sản phẩm bạn cần..." />
+        </div>
+	</header>
+
+  <nav>
+        <div class="nav-container">
+            <ul class="menu">
+                <li><a href="#">Logo</a></li>
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="#">Stores</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="user-actions">
+                <a href="#"><i class="fas fa-user"></i> Your Account</a>
+                <a href="#" class="cart-btn"><i class="fas fa-shopping-cart"></i> Cart</a>
+            </div>
+        </div>
+  </nav>
+    <!-- TemplateBeginEditable name="Edit1" -->
+    <main class="container">
+      <div class="grid">
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"> <i class="far fa-image"></i> Image </div>
+          </div>
+          <div class="card-footer"> Buy 50 mobiles and get a gift card </div>
+        </div>
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"><i class="far fa-image"></i> Image</div>
+          </div>
+          <div class="card-footer">Buy 50 mobiles and get a gift card</div>
+        </div>
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"><i class="far fa-image"></i> Image</div>
+          </div>
+          <div class="card-footer">Buy 50 mobiles and get a gift card</div>
+        </div>
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"><i class="far fa-image"></i> Image</div>
+          </div>
+          <div class="card-footer">Buy 50 mobiles and get a gift card</div>
+        </div>
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"><i class="far fa-image"></i> Image</div>
+          </div>
+          <div class="card-footer">Buy 50 mobiles and get a gift card</div>
+        </div>
+        <div class="card">
+          <div class="card-header">BLACK FRIDAY DEAL</div>
+          <div class="card-body">
+            <div class="placeholder-img"><i class="far fa-image"></i> Image</div>
+          </div>
+          <div class="card-footer">Buy 50 mobiles and get a gift card</div>
+        </div>
+      </div>
+    </main>
+    <!-- TemplateEndEditable --></div>
+
+    
+
+    <footer>
+        <div class="footer-content">
+            <p>Online Store Copyright</p>
+            <div class="newsletter">
+                <label>Get deals:</label>
+                <input type="email" placeholder="Email Address">
+                <button class="signup-btn">Sign Up</button>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

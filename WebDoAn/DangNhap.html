@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi"><!-- #BeginTemplate "/Templates/index.dwt" --><!-- DW6 -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/jQuery.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/DangNhap.js"></script>
+   
+    
+    <link rel="stylesheet" type="text/css" href="css/LienHe.css">
+    <link rel="stylesheet" type="text/css" href="css/Menu.css">
+    <link rel="stylesheet" type="text/css" href="css/Header.css">
+    <link rel="stylesheet" type="text/css" href="css/DangKy.css">
+    
+	<title>X Phone</title>
+    <link rel="icon" type="image/png" href="Picture/Icon.png"/>
+</head>
+
+<body>
+
+
+
+<div class="content-wrapper">
+
+
+	<header class="Header">
+
+    <div class="Logo">
+        <img src="Logo.png"/>
+    </div>
+
+
+    <div class="search">
+        <input id="searchInput" type="text" placeholder="Tìm sản phẩm bạn cần..." />
+    </div>
+
+	</header>
+
+
+  <nav class="Menu">
+        <div class="nav-container">
+            <ul class="menu">
+
+                <li class="active"><a href="index.html">Trang chủ</a></li>
+                <li><a href="Sanpham.html">Thông tin sản phẩm</a></li>
+                <li><a href="Lienhe.html">Liên hệ</a></li>
+            </ul>
+            <div class="user-actions">
+                <a href="DangNhap.html"><i class="fas fa-user"></i> Đăng nhập</a>
+                <a href="DangKyChinh.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Đăng ký</a>
+            </div>
+        </div>
+  </nav>
+
+
+    <!-- #BeginEditable "Edit1" --> 
+    <div id="auth-container">
+        <form id="login-form" onsubmit="return handleLogin(event)">
+            <h3>Đăng Nhập</h3>
+            <input type="email" id="login-email" placeholder="Email" required>
+            <input type="password" id="login-pass" placeholder="Mật khẩu" required>
+            <button type="submit">Đăng Nhập</button>
+        </form>
+    </div>
+<!-- #EndEditable -->
+</div>
+
+
+    <div class="footer_1">
+    <footer>
+        <div class="footer-content">
+            <p>&#169; Online Store Copyright</p>
+            <div class="newsletter">
+                <label>Get deals:</label>
+                <input type="email"  id="newsletter-email" placeholder="Email Address">
+                <button class="signup-btn"  onclick="subscribe()" >GET</button>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+</body>
+<!-- #EndTemplate -->
+</html>

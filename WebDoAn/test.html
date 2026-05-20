@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm thu gọn</title>
+    <style>
+        /* --- CSS Phần trình bày --- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        .product-card {
+            width: 350px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* --- CSS Quan trọng để thu gọn --- */
+        .content-wrapper {
+            position: relative;
+            max-height: 100px; /* Chiều cao khi bị thu gọn */
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out; /* Hiệu ứng trượt */
+        }
+
+        /* Lớp phủ mờ dần khi chưa mở rộng */
+        .content-wrapper::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50px;
+            background: linear-gradient(transparent, white);
+            transition: opacity 0.3s;
+        }
+
+        /* Khi mở rộng: bỏ giới hạn chiều cao và ẩn lớp phủ mờ */
+        .content-wrapper.is-expanded {
+            max-height: 1000px; /* Đặt số lớn hơn nội dung thật */
+        }
+
+        .content-wrapper.is-expanded::after {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* --- CSS Nút bấm --- */
+        .btn-toggle {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-toggle:hover {
+            background-color: #0056b3;
+        }
+
+transition {
+    padding: 5px;
+    width: 200px;
+    height: 300px;
+    background-color: #3bbeff;
+    transition: width 2s ;
+    position: relative; /* z-index chỉ hoạt động khi có position */
+    z-index: 2;/* Số âm để đảm bảo nó nằm dưới mọi thứ khác */
+    margin-bottom: 10px;
+    transition-delay: 0,5s ; /* Đợi 0.5s trước khi bắt đầu mở rộng */
+}
+.transition:hover {
+width: 1060px;
+}
+.nen_transition {
+    width: 100%;
+    height: 300px;
+    background-color: #080808;
+    transition: width 2s;
+    float: right;
+    margin-top: -100%;
+    margin-bottom: 10%;
+    
+    
+    position: relative; /* z-index chỉ hoạt động khi có position */
+    z-index: 1;/* Số âm để đảm bảo nó nằm dưới mọi thứ khác */
+}
+    </style>
+</head>
+<body>
+
+    <div class="product-card">
+        <h2>iPhone 15 Pro Max</h2>
+        
+        <div class="content-wrapper" id="productContent">
+            <p><strong>Thông tin chi tiết:</strong></p>
+            <ul>
+                <li> 
+                    <div class="transition">
+                    <img src="picture/iPhone 17 Pro 256GB.png" alt="Ảnh sản phẩm" class="img_1">
+                </div>
+                <div class="nen_transition">
+                
+                </div>
+            </li>
+                <li>Chip: Apple A17 Pro siêu mạnh.</li>
+                <li>Camera: 48MP, zoom quang 5x.</li>
+                <li>Vỏ Titan siêu bền, nhẹ hơn đáng kể.</li>
+                <li>Cổng sạc USB-C mới nhất.</li>
+                <li>Thời lượng pin lên đến 29 giờ xem video.</li>
+            </ul>
+            <p>Đây là mẫu điện thoại cao cấp nhất của Apple trong năm nay, mang lại trải nghiệm đỉnh cao cho người dùng từ chơi game đến làm việc đồ họa nặng.</p>
+        </div>
+
+        <button class="btn-toggle" id="btnToggle">Xem thêm</button>
+    </div>
+
+    <script>
+        // Đảm bảo Script chạy sau khi HTML đã load xong
+        document.addEventListener("DOMContentLoaded", function() {
+            const content = document.getElementById("productContent");
+            const btn = document.getElementById("btnToggle");
+
+            btn.onclick = function() {
+                // Kiểm tra xem đã có class 'is-expanded' chưa
+                const isExpanded = content.classList.toggle("is-expanded");
+
+                // Cập nhật chữ trên nút bấm
+                if (isExpanded) {
+                    btn.innerText = "Thu gọn";
+                } else {
+                    btn.innerText = "Xem thêm";
+                }
+            };
+        });
+    </script>
+
+</body>
+</html>

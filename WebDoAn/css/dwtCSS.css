@@ -1,0 +1,232 @@
+/* CSS Document */
+
+    /* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: #f4f4f4;
+    /* background: linear-gradient(135deg, #cbcbcb, #887272); */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 21px 0;
+    
+    background-color: #ade8ee;
+}
+
+header p {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.search{
+    flex: 1;
+    display:flex;
+    justify-content:center;
+}
+
+header input{
+    width: min(520px, 100%);
+    padding: 11px 14px;
+    border:none;
+    border-radius: 999px;
+    outline: none;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    background-color: #222;
+    color: white;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.menu li a:hover {
+    background: linear-gradient(150deg, #080808, #c6c6c6);
+    color: white;
+}
+
+.user-actions a {
+    color: #bbb;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.cart-btn {
+    border: 1px solid #fff;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+.cart-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Grid layout */
+.content-wrapper {
+    flex: 1 0 auto; /* Cho phép phần này lớn lên để đẩy footer xuống dưới */
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+   
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 25px;
+    row-gap: 30px;
+    width: 55%;
+    height: 100%;
+}
+
+
+/* Card Styles */
+.card {
+    background: white;
+    border: 1px solid #337ab7;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background-color: #337ab7;
+    color: white;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+}
+
+.card-body {
+    
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.ImgHeader {
+    color: #888;
+    font-size: 16px;
+    padding: 30px 40px 30px 30px;
+    height: 210px;
+    width: 200px;
+
+    
+    
+}
+
+
+
+.card-footer {
+    height: 145px;
+    margin: auto;
+    padding: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #ee0f0f;
+}
+
+/* Footer */
+footer {
+    flex-shrink: 0; /* Ngăn footer bị co lại */
+    background-color: #313131;
+    color: #ccc;
+    padding: 30px 0;
+    
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+    text-align: center;
+}
+.footer_1 {
+    margin-top: 200px;
+}
+
+.newsletter {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    margin-left: 300px;
+}
+
+.newsletter input {
+    padding: 8px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    margin: 0 0 0 10px;
+}
+
+.signup-btn {
+    padding: 8px 15px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signup-btn:hover {
+    background-color: #c9302c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-container {
+        flex-direction: column;
+    }
+}

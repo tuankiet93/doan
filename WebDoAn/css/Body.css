@@ -1,0 +1,163 @@
+/* .Box_add {
+    
+    border-radius: 10px 10px 10px 10px;
+    border-top: none;
+    border: 2px solid black;
+    width: 299px;
+    height: auto;
+    float: right;
+    margin-top: -2500px;
+    margin-bottom: 1900px;
+    position: sticky;
+    top: 10px;
+    z-index: 15;
+    background-color: white;
+    } */
+.Box_add {
+    position: -webkit-sticky; /* Hỗ trợ trình duyệt Safari */
+    position: sticky;
+    top: 160px; /* Thay đổi số này bằng chiều cao thanh menu của bạn */
+    z-index: 10; /* Đảm bảo nó nằm trên các sản phẩm khi cuộn */
+    /* Điều chỉnh giá trị này để đặt Box_add ở vị trí mong muốn */
+    margin-top: -2550px; 
+    margin-bottom: -200px;
+     /* Điều chỉnh giá trị này để tạo khoảng cách đủ lớn cho phần còn lại của trang */
+    margin-right: 70px; /* Khoảng cách từ cạnh phải của trang */
+    /* Giữ nguyên các phần format cũ của bạn */
+    width: 299px;
+    
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    float: right; 
+
+}
+    
+
+
+
+/*code banner*/
+.banner {
+    margin: 20px auto auto auto;
+    img {
+        width: 100%;
+        height: 430px;
+        border-radius: 10px;
+        margin-bottom: -4px;
+        
+    }
+}
+
+.Logo_Box_header{
+        font-size: 25px;
+        width: 60px;
+        margin-left: 10px;
+        padding-top: 7px;
+    }
+
+.Text_Box_Header {
+    margin-left: 50px;
+    margin-top: -25px;
+
+}
+
+.Box_header {
+    border-radius: 10px 10px 0px 0px;
+    border: 2px dashed black;
+
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    margin-left: 20px;
+    width: 260px;
+    height: 50px;
+    
+}
+
+.ImgHeader1 {
+        padding: 30px 40px 10px 10px;
+        width: 205px ;
+    }
+
+.ImgHeader2 {
+        padding: 30px 40px 10px 10px;
+        width: 179px ;
+    }
+
+
+.card-footer {
+   
+    button {
+      width: 160px; 
+      height: 35px;
+      color: blue;
+      
+      margin-left: px;
+    }
+    
+    .p_2 {
+        margin-top: 4px;
+        color: black;
+        font-size: 13px;
+    }
+}
+
+
+/* Container chính của thanh tiến trình */
+.hot-deal {
+  position: relative;
+  width: 150px;
+  height: 23px;
+  background-color: #e0e0e0; /* Màu xám nhạt của nền */
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  margin-left: 4px;
+  margin-top: 20px;
+  margin-bottom: 10px; /* Khoảng cách lề để dễ nhìn */
+}
+
+/* Phần màu gradient thể hiện số lượng đã bán/còn lại */
+.fill-deal{
+  position: absolute;
+  top: 0; /* Căn giữa theo chiều dọc */
+  left: 0;
+  height: 100%;
+  /* Dải màu từ vàng sáng sang cam */
+  background: linear-gradient(90deg, #ffde59 0%, #ff914d 100%);
+  border-radius: 16px 0 0 16px; /* Bo tròn góc trái, góc phải vuông */
+  z-index: 1; /* Nằm dưới chữ và lửa */
+}
+
+
+/* Biểu tượng ngọn lửa */
+.fire-icon {
+  position: absolute;
+  left: -10px; /* Kéo biểu tượng tràn ra ngoài mép trái một chút giống ảnh */
+  top: 50%;
+  transform: translateY(-50%); /* Căn giữa theo chiều dọc */
+  font-size: 25px; /* Kích thước icon */
+  z-index: 3; /* Nổi lên trên cùng */
+  filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.15)); /* Đổ bóng nhẹ cho ngọn lửa */
+}
+
+
+/* Đoạn chữ "Còn 7/10 suất" */
+.text-deal {
+  position: relative;
+  z-index: 3; /* Nổi lên trên thanh màu (fill) */
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 15px; /* Đẩy chữ sang phải một chút tránh đè vào ngọn lửa */
+}
+
+
+
+
+
+
+
